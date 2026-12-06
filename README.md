@@ -8,7 +8,7 @@ Ce dépôt contient les scripts C# réalisés dans le cadre du TP sur les mailla
   - OffMeshController.cs : Script Unity principal qui gère tout le pipeline :
     - Chargement d'un fichier .off en mémoire (LoadOFF).
     - Centrage du maillage autour de l'origine (0, 0, 0) via son centre de gravité (CenterMesh).
-    - Normalisation de la taille dans le cube [-1, 1]^3 (NormalizeMesh).
+    - Normalisation de la taille dans le cube (NormalizeMesh).
     - Calcul manuel des normales par triangle pour l'éclairage (ComputeFaceNormals).
     - Suppression de n faces et des sommets associés (RemoveFacesAndVertices), suivie de l'exportation vers un nouveau fichier .off (SaveOFF).
   
