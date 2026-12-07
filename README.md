@@ -1,3 +1,5 @@
+# Lien du dépot : https://github.com/Mariusrichand/M2_modelisation_geometrique_TP2
+
 # M2_modelisation_geometrique_TP2
 
 Ce dépôt contient les scripts C# réalisés dans le cadre du TP sur les maillages 3D sous Unity. L'objectif est de charger, manipuler, éclairer et exporter des modèles 3D au format ASCII .off en utilisant des structures de données personnalisées (sans passer par les fonctions géométriques natives d'Unity).
